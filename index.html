@@ -118,7 +118,10 @@
     </div>
     <div class="hero__photo-wrap reveal">
       <div class="hero__photo-frame">
-        <img src="/images/sinead-murphy.jpg" alt="Sinead Murphy, Fractional CMO" class="hero__photo" width="690" height="692"/>
+        <picture>
+          <source type="image/webp" srcset="/images/sinead-murphy-345.webp 345w, /images/sinead-murphy-690.webp 690w, /images/sinead-murphy-1035.webp 1035w" sizes="(max-width: 768px) 200px, 345px"/>
+          <img src="/images/sinead-murphy.jpg" alt="Sinead Murphy, Fractional CMO" class="hero__photo" width="690" height="690" fetchpriority="high"/>
+        </picture>
       </div>
     </div>
   </div>
