@@ -169,7 +169,9 @@
     <div><span class="ed-label">Prefer to write?</span><h2>Send a <em>message.</em></h2><p class="ed-lede" style="margin-top:1rem">I reply within one working day.</p></div>
     <div class="ck-hero-form">
       <div class="contact-form-wrap">
-        <form class="contact-form" id="enqForm" action="https://formspree.io/f/xljebern" method="POST">
+        <form class="contact-form" id="enqForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="932199d2-daa7-47bb-9a14-f606bfddb263"/>
+          <input type="hidden" name="from_name" value="SM Marketing website"/>
           <input type="text" name="name" placeholder="Your name" required/>
           <input type="text" name="company" placeholder="Company" required/>
           <input type="email" name="email" placeholder="Email address" required/>
@@ -192,9 +194,9 @@
             <option>Somewhere else</option>
           </select>
           <textarea name="message" placeholder="One sentence on what is not working"></textarea>
-          <input type="hidden" name="_subject" value="New enquiry from SM Marketing website"/>
+          <input type="hidden" name="subject" value="New enquiry from SM Marketing website"/>
           <input type="hidden" name="source" value="contact-page"/>
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"/>
           <button type="submit" class="btn-primary" style="align-self:flex-start;border:none;cursor:pointer;">Send message</button>
           <p class="contact-form__note">See the <a href="/privacy.html">privacy notice</a>. No charge, no obligation.</p>
           <p class="contact-form__note" id="enqError" style="display:none;color:#8a3b2e">Something went wrong. Please email sinead@smmarketinggroup.com.</p>
